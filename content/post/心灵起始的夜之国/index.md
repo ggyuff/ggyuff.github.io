@@ -10,7 +10,7 @@ tags:
 weight: 1       # You can add weight to some posts to override the default sorting (date descending)
 ---
 
-谨此献给一岁的夜之国中的我。
+谨此献给一岁的夜之国中的我。 
 
 写下这个标题的时候，我只知道起点，却全然不知会梦到哪写到哪，不过，写吧，写完就知道了。
 
